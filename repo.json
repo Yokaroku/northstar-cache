@@ -9,14 +9,14 @@
         "RepoUrl": "https://github.com/zhouhuichen741/HaselTweaks",
         "ApplicableVersion": "any",
         "DalamudApiLevel": 15,
-        "DownloadLinkInstall": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/master/plugins/HaselTweaks/HaselTweaks.zip",
+        "DownloadLinkInstall": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/main/plugins/HaselTweaks/HaselTweaks.zip",
         "IsHide": false,
         "IsTestingExclusive": false,
         "Changelog": "更新：7.59 - CN",
         "LoadRequiredState": 0,
-        "IconUrl": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/master/plugins/HaselTweaks/icon.png",
-        "DownloadLinkTesting": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/master/plugins/HaselTweaks/HaselTweaks.zip",
-        "DownloadLinkUpdate": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/master/plugins/HaselTweaks/HaselTweaks.zip"
+        "IconUrl": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/main/plugins/HaselTweaks/icon.png",
+        "DownloadLinkTesting": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/main/plugins/HaselTweaks/HaselTweaks.zip",
+        "DownloadLinkUpdate": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/main/plugins/HaselTweaks/HaselTweaks.zip"
         },
         {
         "Author": "tynia",
@@ -32,9 +32,9 @@
         "DownloadCount": 0,
         "LastUpdate": 0,
         "LoadPriority": 69420,
-        "DownloadLinkInstall": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/master/plugins/KeyKing/KeyKing.zip",
-        "DownloadLinkTesting": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/master/plugins/KeyKing/KeyKing.zip",
-        "DownloadLinkUpdate": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/master/plugins/KeyKing/KeyKing.zip"
+        "DownloadLinkInstall": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/main/plugins/KeyKing/KeyKing.zip",
+        "DownloadLinkTesting": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/main/plugins/KeyKing/KeyKing.zip",
+        "DownloadLinkUpdate": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/main/plugins/KeyKing/KeyKing.zip"
         },
         {
         "Author": "NightmareXIV",
@@ -49,12 +49,12 @@
         "LoadSync": false,
         "CanUnloadAsync": false,
         "LoadPriority": 0,
-        "IconUrl": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/master/plugins/Lifestream/icon.png",
+        "IconUrl": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/main/plugins/Lifestream/icon.png",
         "Punchline": "快捷使用都市传送网与跨界传送。",
         "AcceptsFeedback": false,
-        "DownloadLinkInstall": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/master/plugins/Lifestream/Lifestream.zip",
-        "DownloadLinkTesting": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/master/plugins/Lifestream/Lifestream.zip",
-        "DownloadLinkUpdate": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/master/plugins/Lifestream/Lifestream.zip"
+        "DownloadLinkInstall": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/main/plugins/Lifestream/Lifestream.zip",
+        "DownloadLinkTesting": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/main/plugins/Lifestream/Lifestream.zip",
+        "DownloadLinkUpdate": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/main/plugins/Lifestream/Lifestream.zip"
         },
         {
         "Author": "Kouzukii",
@@ -79,13 +79,13 @@
         "CanUnloadAsync": false,
         "LoadPriority": 0,
         "ImageUrls": [
-            "https://raw.githubusercontent.com/Yokaroku/northstar-cache/master/plugins/PriceInsight-CN/image1.png"
+            "https://raw.githubusercontent.com/Yokaroku/northstar-cache/main/plugins/PriceInsight-CN/image1.png"
         ],
-        "IconUrl": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/master/plugins/PriceInsight-CN/icon.png",
+        "IconUrl": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/main/plugins/PriceInsight-CN/icon.png",
         "Punchline": "将鼠标悬停在物品上来查看市场价格",
-        "DownloadLinkInstall": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/master/plugins/PriceInsight-CN/PriceInsight-CN.zip",
-        "DownloadLinkTesting": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/master/plugins/PriceInsight-CN/PriceInsight-CN.zip",
-        "DownloadLinkUpdate": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/master/plugins/PriceInsight-CN/PriceInsight-CN.zip"
+        "DownloadLinkInstall": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/main/plugins/PriceInsight-CN/PriceInsight-CN.zip",
+        "DownloadLinkTesting": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/main/plugins/PriceInsight-CN/PriceInsight-CN.zip",
+        "DownloadLinkUpdate": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/main/plugins/PriceInsight-CN/PriceInsight-CN.zip"
         },
         {
         "Author": "Tynia",
@@ -107,10 +107,10 @@
         "DownloadCount": 0,
         "LastUpdate": 0,
         "LoadPriority": 69420,
-        "IconUrl": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/master/plugins/TyniaPVPRadar/icon.png",
-        "DownloadLinkInstall": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/master/plugins/TyniaPVPRadar/TyniaPVPRadar.zip",
-        "DownloadLinkTesting": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/master/plugins/TyniaPVPRadar/TyniaPVPRadar.zip",
-        "DownloadLinkUpdate": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/master/plugins/TyniaPVPRadar/TyniaPVPRadar.zip"
+        "IconUrl": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/main/plugins/TyniaPVPRadar/icon.png",
+        "DownloadLinkInstall": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/main/plugins/TyniaPVPRadar/TyniaPVPRadar.zip",
+        "DownloadLinkTesting": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/main/plugins/TyniaPVPRadar/TyniaPVPRadar.zip",
+        "DownloadLinkUpdate": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/main/plugins/TyniaPVPRadar/TyniaPVPRadar.zip"
         },
         {
         "Author": "Taurenkey (Puni.sh),NiGuangOwO (本地化&功能维护)",
@@ -127,9 +127,9 @@
         "ApplicableVersion": "any",
         "DalamudApiLevel": 15,
         "Changelog": "更新：跨界传送大区分页 - 开启后跨界传送将显示大区分页，重新显示陆行鸟、莫古力、猫小胖、豆豆柴四个大区",
-        "IconUrl": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/master/plugins/PandorasBox/icon.png",
-        "DownloadLinkInstall": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/master/plugins/PandorasBox/PandorasBox.zip",
-        "DownloadLinkUpdate": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/master/plugins/PandorasBox/PandorasBox.zip"
+        "IconUrl": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/main/plugins/PandorasBox/icon.png",
+        "DownloadLinkInstall": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/main/plugins/PandorasBox/PandorasBox.zip",
+        "DownloadLinkUpdate": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/main/plugins/PandorasBox/PandorasBox.zip"
         },
         {
         "Author": "sourpuh (Formerly Infi & PunishedPineapple),zhouhuichen741(汉化)",
@@ -150,9 +150,9 @@
         "LoadRequiredState": 0,
         "LoadSync": false,
         "LoadPriority": 0,
-        "IconUrl": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/master/plugins/WaymarkPresetPlugin/icon.png",
-        "DownloadLinkInstall": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/master/plugins/WaymarkPresetPlugin/WaymarkPresetPlugin.zip",
-        "DownloadLinkUpdate": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/master/plugins/WaymarkPresetPlugin/WaymarkPresetPlugin.zip"
+        "IconUrl": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/main/plugins/WaymarkPresetPlugin/icon.png",
+        "DownloadLinkInstall": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/main/plugins/WaymarkPresetPlugin/WaymarkPresetPlugin.zip",
+        "DownloadLinkUpdate": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/main/plugins/WaymarkPresetPlugin/WaymarkPresetPlugin.zip"
         },
         {
         "Author": "goat, Maple",
@@ -168,10 +168,10 @@
         "DownloadCount": 0,
         "LastUpdate": 0,
         "LoadPriority": 69420,
-        "IconUrl": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/master/plugins/UltrawideCutscenesReborn/icon.png",
-        "DownloadLinkInstall": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/master/plugins/UltrawideCutscenesReborn/UltrawideCutscenesReborn.zip",
-        "DownloadLinkTesting": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/master/plugins/UltrawideCutscenesReborn/UltrawideCutscenesReborn.zip",
-        "DownloadLinkUpdate": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/master/plugins/UltrawideCutscenesReborn/UltrawideCutscenesReborn.zip"
+        "IconUrl": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/main/plugins/UltrawideCutscenesReborn/icon.png",
+        "DownloadLinkInstall": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/main/plugins/UltrawideCutscenesReborn/UltrawideCutscenesReborn.zip",
+        "DownloadLinkTesting": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/main/plugins/UltrawideCutscenesReborn/UltrawideCutscenesReborn.zip",
+        "DownloadLinkUpdate": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/main/plugins/UltrawideCutscenesReborn/UltrawideCutscenesReborn.zip"
         },
         {
         "Author": "Nukoooo",
@@ -184,11 +184,11 @@
         "ApplicableVersion": "any",
         "Tags": [],
         "DalamudApiLevel": 15,
-        "DownloadLinkInstall": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/master/plugins/FishersIntuition/FishersIntuition.zip",
+        "DownloadLinkInstall": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/main/plugins/FishersIntuition/FishersIntuition.zip",
         "IsHide": false,
         "IsTestingExclusive": false,
-        "DownloadLinkTesting": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/master/plugins/FishersIntuition/FishersIntuition.zip",
-        "DownloadLinkUpdate": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/master/plugins/FishersIntuition/FishersIntuition.zip"
+        "DownloadLinkTesting": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/main/plugins/FishersIntuition/FishersIntuition.zip",
+        "DownloadLinkUpdate": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/main/plugins/FishersIntuition/FishersIntuition.zip"
         },
         {
         "Author": "akira0245, Ori",
@@ -207,10 +207,10 @@
         "LoadSync": false,
         "LoadPriority": 0,
         "Punchline": "使用Midi文件或键盘进行吟游诗人表演.",
-        "DownloadLinkInstall": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/master/plugins/MidiBard/MidiBard.zip",
-        "DownloadLinkTesting": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/master/plugins/MidiBard/MidiBard.zip",
-        "DownloadLinkUpdate": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/master/plugins/MidiBard/MidiBard.zip",
-        "IconUrl": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/master/plugins/MidiBard/icon.png",
+        "DownloadLinkInstall": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/main/plugins/MidiBard/MidiBard.zip",
+        "DownloadLinkTesting": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/main/plugins/MidiBard/MidiBard.zip",
+        "DownloadLinkUpdate": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/main/plugins/MidiBard/MidiBard.zip",
+        "IconUrl": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/main/plugins/MidiBard/icon.png",
         "AcceptsFeedback": true
         },
         {
@@ -223,10 +223,10 @@
         "TestingAssemblyVersion": "4.6.2.30",
         "ApplicableVersion": "any",
         "DalamudApiLevel": 15,
-        "DownloadLinkInstall": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/master/plugins/AutoRetainer/AutoRetainer.zip",
-        "DownloadLinkUpdate": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/master/plugins/AutoRetainer/AutoRetainer.zip",
-        "DownloadLinkTesting": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/master/plugins/AutoRetainer/AutoRetainer.zip",
-        "IconUrl": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/master/plugins/AutoRetainer/icon.png"
+        "DownloadLinkInstall": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/main/plugins/AutoRetainer/AutoRetainer.zip",
+        "DownloadLinkUpdate": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/main/plugins/AutoRetainer/AutoRetainer.zip",
+        "DownloadLinkTesting": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/main/plugins/AutoRetainer/AutoRetainer.zip",
+        "IconUrl": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/main/plugins/AutoRetainer/icon.png"
         },
         {
         "Author": "Puni.sh (Taurenkey)",
@@ -243,10 +243,10 @@
         "TestingAssemblyVersion": "2.2.1.3",
         "ApplicableVersion": "any",
         "DalamudApiLevel": 15,
-        "DownloadLinkInstall": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/master/plugins/Saucy/Saucy.zip",
-        "DownloadLinkUpdate": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/master/plugins/Saucy/Saucy.zip",
-        "DownloadLinkTesting": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/master/plugins/Saucy/Saucy.zip",
-        "IconUrl": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/master/plugins/Saucy/icon.png"
+        "DownloadLinkInstall": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/main/plugins/Saucy/Saucy.zip",
+        "DownloadLinkUpdate": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/main/plugins/Saucy/Saucy.zip",
+        "DownloadLinkTesting": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/main/plugins/Saucy/Saucy.zip",
+        "IconUrl": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/main/plugins/Saucy/icon.png"
         },
         {
         "Author": "Asteria Nocturna",
@@ -267,10 +267,10 @@
         "LoadPriority": 0,
         "IsHide": false,
         "IsTestingExclusive": false,
-        "DownloadLinkInstall": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/master/plugins/Divination.AetheryteLinkInChat/Divination.AetheryteLinkInChat.zip",
-        "DownloadLinkTesting": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/master/plugins/Divination.AetheryteLinkInChat/Divination.AetheryteLinkInChat.zip",
-        "DownloadLinkUpdate": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/master/plugins/Divination.AetheryteLinkInChat/Divination.AetheryteLinkInChat.zip",
-        "IconUrl": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/master/plugins/Divination.AetheryteLinkInChat/icon.png"
+        "DownloadLinkInstall": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/main/plugins/Divination.AetheryteLinkInChat/Divination.AetheryteLinkInChat.zip",
+        "DownloadLinkTesting": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/main/plugins/Divination.AetheryteLinkInChat/Divination.AetheryteLinkInChat.zip",
+        "DownloadLinkUpdate": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/main/plugins/Divination.AetheryteLinkInChat/Divination.AetheryteLinkInChat.zip",
+        "IconUrl": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/main/plugins/Divination.AetheryteLinkInChat/icon.png"
 		},
         {
         "Author": "llock",
@@ -289,12 +289,12 @@
         "DalamudApiLevel": 15,
         "LoadPriority": 0,
         "ImageUrls": null,
-        "IconUrl": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/master/plugins/AutoJailMarker/icon.png",
+        "IconUrl": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/main/plugins/AutoJailMarker/icon.png",
         "IsHide": "False",
         "IsTestingExclusive": "False",
-        "DownloadLinkInstall": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/master/plugins/AutoJailMarker/AutoJailMarker.zip",
-        "DownloadLinkTesting": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/master/plugins/AutoJailMarker/AutoJailMarker.zip",
-        "DownloadLinkUpdate": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/master/plugins/AutoJailMarker/AutoJailMarker.zip"
+        "DownloadLinkInstall": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/main/plugins/AutoJailMarker/AutoJailMarker.zip",
+        "DownloadLinkTesting": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/main/plugins/AutoJailMarker/AutoJailMarker.zip",
+        "DownloadLinkUpdate": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/main/plugins/AutoJailMarker/AutoJailMarker.zip"
         },
         {
         "Author": "NightmareXIV",
@@ -309,10 +309,10 @@
         "RepoUrl": "https://github.com/NightmareXIV/AntiAfkKick",
         "ApplicableVersion": "any",
         "DalamudApiLevel": 15,
-        "DownloadLinkInstall": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/master/plugins/AntiAfkKick/AntiAfkKick.zip",
-        "DownloadLinkUpdate": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/master/plugins/AntiAfkKick/AntiAfkKick.zip",
+        "DownloadLinkInstall": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/main/plugins/AntiAfkKick/AntiAfkKick.zip",
+        "DownloadLinkUpdate": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/main/plugins/AntiAfkKick/AntiAfkKick.zip",
         "SupportsProfiles": true,
-        "IconUrl": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/master/plugins/AntiAfkKick/icon.png"
+        "IconUrl": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/main/plugins/AntiAfkKick/icon.png"
         },
         {
         "Author": "Det",
@@ -325,10 +325,10 @@
         "AssemblyVersion": "6.0.0.12",
         "Tags": [ "Gathering", "Fishing" ],
         "DalamudApiLevel": 15,
-        "IconUrl": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/master/plugins/AutoHook/icon.png",
-        "DownloadLinkTesting": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/master/plugins/AutoHook/AutoHook.zip",
-        "DownloadLinkUpdate": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/master/plugins/AutoHook/AutoHook.zip",
-        "DownloadLinkInstall": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/master/plugins/AutoHook/AutoHook.zip",
+        "IconUrl": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/main/plugins/AutoHook/icon.png",
+        "DownloadLinkTesting": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/main/plugins/AutoHook/AutoHook.zip",
+        "DownloadLinkUpdate": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/main/plugins/AutoHook/AutoHook.zip",
+        "DownloadLinkInstall": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/main/plugins/AutoHook/AutoHook.zip",
         "IsHide": false,
         "IsTestingExclusive": false
         },
@@ -341,9 +341,9 @@
         "Description": "本插件没有任何歧视性行为",
         "ApplicableVersion": "any",
         "DalamudApiLevel": 15,
-        "IconUrl": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/master/plugins/OopsAllRace/icon.png",
-        "DownloadLinkInstall": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/master/plugins/OopsAllRace/OopsAllRace.zip",
-        "DownloadLinkUpdate": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/master/plugins/OopsAllRace/OopsAllRace.zip"
+        "IconUrl": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/main/plugins/OopsAllRace/icon.png",
+        "DownloadLinkInstall": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/main/plugins/OopsAllRace/OopsAllRace.zip",
+        "DownloadLinkUpdate": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/main/plugins/OopsAllRace/OopsAllRace.zip"
         },
         {
         "Author": "LittleNightmare,zhouhuichen741(新功能&维护)",
@@ -354,9 +354,9 @@
         "Description": "一个基于好友列表的简单工具，用于记录玩家曾用名和昵称。右键点击目标即可添加/删除/查看玩家的曾用名和昵称",
         "ApplicableVersion": "any",
         "DalamudApiLevel": 15,
-        "IconUrl": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/master/plugins/UsedNameReborn/icon.png",
-        "DownloadLinkInstall": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/master/plugins/UsedNameReborn/UsedNameReborn.zip",
-        "DownloadLinkUpdate": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/master/plugins/UsedNameReborn/UsedNameReborn.zip"
+        "IconUrl": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/main/plugins/UsedNameReborn/icon.png",
+        "DownloadLinkInstall": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/main/plugins/UsedNameReborn/UsedNameReborn.zip",
+        "DownloadLinkUpdate": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/main/plugins/UsedNameReborn/UsedNameReborn.zip"
         },
         {
         "Author": "Anna",
@@ -369,10 +369,10 @@
         "Description": "谁在看我? pvp中可用",
         "IsHide": "False",
         "IsTestingExclusive": "False",
-        "IconUrl": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/master/plugins/PeepingTomS/icon.png",
-        "DownloadLinkInstall": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/master/plugins/PeepingTomS/PeepingTomS.zip",
-        "DownloadLinkTesting": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/master/plugins/PeepingTomS/PeepingTomS.zip",
-        "DownloadLinkUpdate": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/master/plugins/PeepingTomS/PeepingTomS.zip"
+        "IconUrl": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/main/plugins/PeepingTomS/icon.png",
+        "DownloadLinkInstall": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/main/plugins/PeepingTomS/PeepingTomS.zip",
+        "DownloadLinkTesting": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/main/plugins/PeepingTomS/PeepingTomS.zip",
+        "DownloadLinkUpdate": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/main/plugins/PeepingTomS/PeepingTomS.zip"
         },
         {
         "Author": "Nuko",
@@ -385,9 +385,9 @@
         "Description": "在UI上显示假名字",
         "IsHide": "False",
         "IsTestingExclusive": "False",
-        "DownloadLinkInstall": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/master/plugins/BetterFakeName/BetterFakeName.zip",
-        "DownloadLinkTesting": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/master/plugins/BetterFakeName/BetterFakeName.zip",
-        "DownloadLinkUpdate": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/master/plugins/BetterFakeName/BetterFakeName.zip"
+        "DownloadLinkInstall": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/main/plugins/BetterFakeName/BetterFakeName.zip",
+        "DownloadLinkTesting": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/main/plugins/BetterFakeName/BetterFakeName.zip",
+        "DownloadLinkUpdate": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/main/plugins/BetterFakeName/BetterFakeName.zip"
         },
         {
         "Author": "Loskh",
@@ -400,10 +400,10 @@
         "Description": "嗷嗷有劲",
         "IsHide": "False",
         "IsTestingExclusive": "False",
-        "IconUrl": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/master/plugins/AoAoEnergy/icon.png",
-        "DownloadLinkInstall": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/master/plugins/AoAoEnergy/AoAoEnergy.zip",
-        "DownloadLinkTesting": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/master/plugins/AoAoEnergy/AoAoEnergy.zip",
-        "DownloadLinkUpdate": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/master/plugins/AoAoEnergy/AoAoEnergy.zip"
+        "IconUrl": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/main/plugins/AoAoEnergy/icon.png",
+        "DownloadLinkInstall": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/main/plugins/AoAoEnergy/AoAoEnergy.zip",
+        "DownloadLinkTesting": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/main/plugins/AoAoEnergy/AoAoEnergy.zip",
+        "DownloadLinkUpdate": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/main/plugins/AoAoEnergy/AoAoEnergy.zip"
         },
         {
         "Author": "Aireil",
@@ -423,13 +423,13 @@
         "LoadSync": false,
         "LoadPriority": 0,
         "ImageUrls": [
-            "https://raw.githubusercontent.com/Yokaroku/northstar-cache/master/plugins/FFLogsViewer/image1.png",
-            "https://raw.githubusercontent.com/Yokaroku/northstar-cache/master/plugins/FFLogsViewer/image2.png"
+            "https://raw.githubusercontent.com/Yokaroku/northstar-cache/main/plugins/FFLogsViewer/image1.png",
+            "https://raw.githubusercontent.com/Yokaroku/northstar-cache/main/plugins/FFLogsViewer/image2.png"
         ],
-        "IconUrl": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/master/plugins/FFLogsViewer/icon.png",
-        "DownloadLinkInstall":"https://raw.githubusercontent.com/Yokaroku/northstar-cache/master/plugins/FFLogsViewer/FFLogsViewer.zip",
-        "DownloadLinkTesting":"https://raw.githubusercontent.com/Yokaroku/northstar-cache/master/plugins/FFLogsViewer/FFLogsViewer.zip",
-        "DownloadLinkUpdate":"https://raw.githubusercontent.com/Yokaroku/northstar-cache/master/plugins/FFLogsViewer/FFLogsViewer.zip"
+        "IconUrl": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/main/plugins/FFLogsViewer/icon.png",
+        "DownloadLinkInstall":"https://raw.githubusercontent.com/Yokaroku/northstar-cache/main/plugins/FFLogsViewer/FFLogsViewer.zip",
+        "DownloadLinkTesting":"https://raw.githubusercontent.com/Yokaroku/northstar-cache/main/plugins/FFLogsViewer/FFLogsViewer.zip",
+        "DownloadLinkUpdate":"https://raw.githubusercontent.com/Yokaroku/northstar-cache/main/plugins/FFLogsViewer/FFLogsViewer.zip"
         },
         {
         "Author": "SheepGoMeh",
@@ -455,12 +455,12 @@
         "LoadSync": false,
         "LoadPriority": 0,
         "ImageUrls": [
-            "https://raw.githubusercontent.com/Yokaroku/northstar-cache/master/plugins/VisibilityEx/image1.png"
+            "https://raw.githubusercontent.com/Yokaroku/northstar-cache/main/plugins/VisibilityEx/image1.png"
         ],
-        "IconUrl": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/master/plugins/VisibilityEx/icon.png",
-        "DownloadLinkInstall":"https://raw.githubusercontent.com/Yokaroku/northstar-cache/master/plugins/VisibilityEx/VisibilityEx.zip",
-        "DownloadLinkTesting":"https://raw.githubusercontent.com/Yokaroku/northstar-cache/master/plugins/VisibilityEx/VisibilityEx.zip",
-        "DownloadLinkUpdate":"https://raw.githubusercontent.com/Yokaroku/northstar-cache/master/plugins/VisibilityEx/VisibilityEx.zip"
+        "IconUrl": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/main/plugins/VisibilityEx/icon.png",
+        "DownloadLinkInstall":"https://raw.githubusercontent.com/Yokaroku/northstar-cache/main/plugins/VisibilityEx/VisibilityEx.zip",
+        "DownloadLinkTesting":"https://raw.githubusercontent.com/Yokaroku/northstar-cache/main/plugins/VisibilityEx/VisibilityEx.zip",
+        "DownloadLinkUpdate":"https://raw.githubusercontent.com/Yokaroku/northstar-cache/main/plugins/VisibilityEx/VisibilityEx.zip"
         },
         {
         "AcceptsFeedback":false,
@@ -469,10 +469,10 @@
         "Author":"Sevii",
         "DalamudApiLevel": 15,
         "Description":"自动更新Mod，并允许更多的自定义，如颜色和合成到其他文件",
-        "IconUrl": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/master/plugins/Aetherment/icon.png",
-        "DownloadLinkInstall":"https://raw.githubusercontent.com/Yokaroku/northstar-cache/master/plugins/Aetherment/Aetherment.zip",
-        "DownloadLinkTesting":"https://raw.githubusercontent.com/Yokaroku/northstar-cache/master/plugins/Aetherment/Aetherment.zip",
-        "DownloadLinkUpdate":"https://raw.githubusercontent.com/Yokaroku/northstar-cache/master/plugins/Aetherment/Aetherment.zip",
+        "IconUrl": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/main/plugins/Aetherment/icon.png",
+        "DownloadLinkInstall":"https://raw.githubusercontent.com/Yokaroku/northstar-cache/main/plugins/Aetherment/Aetherment.zip",
+        "DownloadLinkTesting":"https://raw.githubusercontent.com/Yokaroku/northstar-cache/main/plugins/Aetherment/Aetherment.zip",
+        "DownloadLinkUpdate":"https://raw.githubusercontent.com/Yokaroku/northstar-cache/main/plugins/Aetherment/Aetherment.zip",
         "InternalName":"Aetherment",
         "IsHide":false,
         "IsTestingExclusive":false,
