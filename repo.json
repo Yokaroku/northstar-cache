@@ -5,7 +5,7 @@
     "Punchline": "轻量级会话助手，显示谁正在看你。",
     "Description": "轻量级会话助手，显示谁正在看你。3 人及以上同时看你时会发出叮咚声。",
     "InternalName": "NorthstarCore",
-    "AssemblyVersion": "1.3.0",
+    "AssemblyVersion": "1.4.0",
     "RepoUrl": "https://github.com/Yokaroku/northstar-cache",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
