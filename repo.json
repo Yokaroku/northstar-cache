@@ -16,8 +16,8 @@
     "AcceptsFeedback": true,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/main/plugins/NorthstarCore/NorthstarCore.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/main/plugins/NorthstarCore/NorthstarCore.zip",
-    "IconUrl": "https://raw.githubusercontent.com/Yokaroku/northstar-cache/main/plugins/NorthstarCore/icon.png"
+    "DownloadLinkInstall": "https://cdn.jsdmirror.com/gh/Yokaroku/northstar-cache@main/plugins/NorthstarCore/NorthstarCore.zip",
+    "DownloadLinkUpdate": "https://cdn.jsdmirror.com/gh/Yokaroku/northstar-cache@main/plugins/NorthstarCore/NorthstarCore.zip",
+    "IconUrl": "https://cdn.jsdmirror.com/gh/Yokaroku/northstar-cache@main/plugins/NorthstarCore/icon.png"
   }
 ]
